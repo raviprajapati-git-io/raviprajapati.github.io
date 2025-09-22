@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravi Prajapati - AI & Java Developer</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins for a modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons for crisp, professional icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <style>
+        /* Custom styles to enhance Tailwind */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0d1117; /* GitHub dark background */
+            color: #c9d1d9;
+        }
+
+        /* Animated gradient for the hero background */
+        .gradient-bg {
+            background: linear-gradient(-45deg, #0d1117, #161b22, #0d1117, #1a222e);
+            background-size: 400% 400%;
+            animation: gradient-animation 15s ease infinite;
+        }
+
+        @keyframes gradient-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Glassmorphism effect for cards */
+        .glass-card {
+            background: rgba(22, 27, 34, 0.5); /* Semi-transparent background */
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border: 1px solid rgba(59, 130, 246, 0.5);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Custom scrollbar for a modern look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #161b22;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: #3b82f6;
+            border-radius: 10px;
+            border: 2px solid #161b22;
+        }
+    </style>
+</head>
+<body class="gradient-bg">
+
+    <!-- Header & Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-card mx-4 my-2 rounded-xl">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-white">Ravi Prajapati</a>
+            <div class="hidden md:flex space-x-6 text-gray-300">
+                <a href="#about" class="hover:text-blue-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-blue-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-blue-400 transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-blue-400 transition-colors">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-3 space-y-2">
+             <a href="#about" class="block hover:text-blue-400 transition-colors">About</a>
+             <a href="#skills" class="block hover:text-blue-400 transition-colors">Skills</a>
+             <a href="#projects" class="block hover:text-blue-400 transition-colors">Projects</a>
+             <a href="#contact" class="block hover:text-blue-400 transition-colors">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 pt-24">
+        
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">
+                Aspiring Full Stack Developer
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-3xl mb-8">
+                A passionate developer with a Master's in Computer Application and hands-on experience developing web applications using Java, J2EE, and MySQL.
+            </p>
+            <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition-transform transform hover:scale-105">
+                View My Work
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">About Me</h2>
+            <div class="glass-card rounded-xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-12">
+                <img src="https://placehold.co/150x150/1a222e/c9d1d9?text=RP" alt="Ravi Prajapati" class="rounded-full w-36 h-36 border-4 border-gray-700">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4 text-white">Hello, I'm Ravi Prajapati</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        I am a detail-oriented software developer with a strong foundation in Java and the J2EE framework. My experience as a Full Stack Developer Intern at Ypsilon IT Solutions involved developing and maintaining dynamic modules for an online course management system. I have a proven ability to contribute to the full software development lifecycle, from concept and design to testing. I am seeking to leverage my technical skills and determination to contribute to a challenging development role in a reputed organization.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Technical Skills</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                <div class="glass-card rounded-lg p-6 flex flex-col items-center justify-center">
+                    <i data-lucide="code" class="w-12 h-12 mb-3 text-blue-400"></i>
+                    <span class="font-semibold">Java</span>
+                </div>
+                <div class="glass-card rounded-lg p-6 flex flex-col items-center justify-center">
+                    <i data-lucide="server" class="w-12 h-12 mb-3 text-green-400"></i>
+                    <span class="font-semibold">J2EE</span>
+                </div>
+                <div class="glass-card rounded-lg p-6 flex flex-col items-center justify-center">
+                    <i data-lucide="database" class="w-12 h-12 mb-3 text-orange-400"></i>
+                    <span class="font-semibold">MySQL</span>
+                </div>
+                <div class="glass-card rounded-lg p-6 flex flex-col items-center justify-center">
+                    <i data-lucide="layout-template" class="w-12 h-12 mb-3 text-cyan-400"></i>
+                    <span class="font-semibold">HTML & CSS</span>
+                </div>
+                <div class="glass-card rounded-lg p-6 flex flex-col items-center justify-center">
+                    <i data-lucide="braces" class="w-12 h-12 mb-3 text-yellow-400"></i>
+                    <span class="font-semibold">JavaScript</span>
+                </div>
+                <div class="glass-card rounded-lg p-6 flex flex-col items-center justify-center">
+                    <i data-lucide="code" class="w-12 h-12 mb-3 text-purple-400"></i>
+                    <span class="font-semibold">C/C++</span>
+                </div>
+                 <div class="glass-card rounded-lg p-6 flex flex-col items-center justify-center">
+                    <i data-lucide="git-branch" class="w-12 h-12 mb-3 text-red-400"></i>
+                    <span class="font-semibold">Git & GitHub</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">My Projects</h2>
+            <div class="grid md:grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Project 1: AI-Powered Resume Analyzer -->
+                <div class="glass-card rounded-xl overflow-hidden">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-white">AI-Powered Resume Analyzer</h3>
+                        <p class="text-gray-300 mb-6">
+                            Developed a web application using Java (Servlets, JSP) and J2EE to parse and analyze resumes against job descriptions. The system extracts key information, and the MySQL database stores candidate information and analysis results for reporting.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-blue-900/50 text-blue-300 text-xs font-semibold px-2.5 py-1 rounded-full">Java</span>
+                            <span class="bg-green-900/50 text-green-300 text-xs font-semibold px-2.5 py-1 rounded-full">J2EE</span>
+                             <span class="bg-yellow-900/50 text-yellow-300 text-xs font-semibold px-2.5 py-1 rounded-full">Servlets/JSP</span>
+                            <span class="bg-orange-900/50 text-orange-300 text-xs font-semibold px-2.5 py-1 rounded-full">MySQL</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <a href="#" target="_blank" class="text-blue-400 hover:text-blue-300 font-semibold flex items-center gap-2">
+                                <i data-lucide="github"></i>
+                                View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Education Management System -->
+                <div class="glass-card rounded-xl overflow-hidden">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-white">Education Management System</h3>
+                        <p class="text-gray-300 mb-6">
+                            Developed a web-based academic platform with role-based modules for students and administrators. Implemented CRUD operations, instructor functionalities, and handled user authentication and role-based access control for Admin, Faculty, and Student modules.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-blue-900/50 text-blue-300 text-xs font-semibold px-2.5 py-1 rounded-full">Java</span>
+                            <span class="bg-green-900/50 text-green-300 text-xs font-semibold px-2.5 py-1 rounded-full">J2EE</span>
+                            <span class="bg-yellow-900/50 text-yellow-300 text-xs font-semibold px-2.5 py-1 rounded-full">Servlets</span>
+                            <span class="bg-orange-900/50 text-orange-300 text-xs font-semibold px-2.5 py-1 rounded-full">MySQL</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <a href="#" target="_blank" class="text-blue-400 hover:text-blue-300 font-semibold flex items-center gap-2">
+                                <i data-lucide="github"></i>
+                                View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Contact Section -->
+    <footer id="contact" class="py-16 text-center">
+        <h2 class="text-3xl font-bold text-center mb-4 text-white">Get In Touch</h2>
+        <p class="text-gray-400 mb-8">I'm currently open to new opportunities. Feel free to reach out directly!</p>
+
+        <!-- Visible Contact Details -->
+        <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8 mb-8 text-lg">
+            <div class="flex items-center gap-3">
+                <i data-lucide="mail" class="w-6 h-6 text-blue-400"></i>
+                <span id="email-address" class="text-gray-300">Rajgorvar258036@gmail.com</span>
+                <!-- ADDED: Copy button -->
+                <button id="copy-button" title="Copy email address" class="p-1 rounded-md hover:bg-gray-700 transition-colors">
+                    <i data-lucide="copy" class="w-5 h-5 text-gray-400"></i>
+                </button>
+            </div>
+            <div class="flex items-center gap-3">
+                <i data-lucide="phone" class="w-6 h-6 text-blue-400"></i>
+                <span class="text-gray-300">+91 6232373264</span>
+            </div>
+        </div>
+
+        <a href="mailto:Rajgorvar258036@gmail.com" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition-transform transform hover:scale-105 mb-12">
+            Email Me
+        </a>
+        <div class="flex justify-center space-x-6">
+            <a href="#" target="_blank" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="github" class="w-8 h-8"></i></a>
+            <a href="https://linkedin.com/in/ravi-prajapati-a78791376" target="_blank" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="linkedin" class="w-8 h-8"></i></a>
+        </div>
+        <p class="mt-12 text-gray-500 text-sm">&copy; 2025 Ravi Prajapati. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Render Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // --- ADDED: Copy email functionality ---
+        const copyButton = document.getElementById('copy-button');
+        const emailAddress = document.getElementById('email-address').textContent;
+
+        copyButton.addEventListener('click', () => {
+            const tempInput = document.createElement('input');
+            document.body.appendChild(tempInput);
+            tempInput.value = emailAddress;
+            tempInput.select();
+            
+            try {
+                document.execCommand('copy');
+                // Provide visual feedback
+                copyButton.innerHTML = '<i data-lucide="check" class="w-5 h-5 text-green-400"></i>';
+                lucide.createIcons(); // Re-render the new icon
+
+                setTimeout(() => {
+                    copyButton.innerHTML = '<i data-lucide="copy" class="w-5 h-5 text-gray-400"></i>';
+                    lucide.createIcons(); // Revert to the original icon
+                }, 2000);
+
+            } catch (err) {
+                console.error('Failed to copy email: ', err);
+                alert('Failed to copy email address.');
+            } finally {
+                document.body.removeChild(tempInput);
+            }
+        });
+        // --- End of new functionality ---
+
+        // Add scroll animation effect
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                    entry.target.classList.remove('opacity-0');
+                }
+            });
+        });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('opacity-0', 'transition-opacity', 'duration-1000');
+            observer.observe(section);
+        });
+
+        // Add custom animation classes to Tailwind config
+        tailwind.config = {
+          theme: {
+            extend: {
+              keyframes: {
+                'fade-in': {
+                  '0%': { opacity: '0', transform: 'translateY(20px)' },
+                  '100%': { opacity: '1', transform: 'translateY(0)' },
+                },
+              },
+              animation: {
+                'fade-in': 'fade-in 1s ease-out forwards',
+              },
+            },
+          },
+        }
+
+    </script>
+</body>
+</html>
+
+
+
